@@ -1,4 +1,4 @@
-# Pedal keyboard
+# Pedal keyboard ESP32S3
 
 ![peddals](assets/pedals.png "Inside of pedals")
 
